@@ -8,4 +8,4 @@ We have compiled a [Reading list](https://github.com/scg-unibe-ch/ese2021/wiki/R
 
 [Deliverables](https://github.com/scg-unibe-ch/ese2021/wiki/Deliverables) specify which deliverables are expected for each exercise hour.
 
-The project scaffolding can be found in [Getting started](https://github.com/scg-unibe-ch/ese2021/wiki/Getting-started).
+The project scaffolding can be found in [here](https://google.com) **TBD**.
