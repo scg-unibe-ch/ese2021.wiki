@@ -10,4 +10,4 @@ At the end of milestone 2, teams should be done with implementing the **TBD**. T
 At the end of milestone 3, teams should have a good understanding of extending class diagrams (underlying domain model), different types of relationships between classes, and cost estimations models.
 
 ### Post Milestone 3
-Before the first presentation day, all teams should be done with implementing all previous features and should be able to add a surprise feature of their choice. They should have a good understanding of all previously learned concepts.
+Before the first presentation day, all teams should be done with implementing all previous features and **could** add a surprise feature of their choice. They should have a good understanding of all previously learned concepts.
