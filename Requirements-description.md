@@ -3,7 +3,7 @@ Teams are already provided with working registration and authentication for both
 Related resources can be found in [the reading list](https://github.com/scg-unibe-ch/ese2020/wiki/Reading-list).
 
 
-### Feature 2: Add, update, remove fan pages
+### Feature 2: Add, update, remove fan posts
 **TBD**
 Both backend and frontend must be implemented.
 Related resources can be found in [the reading list](https://github.com/scg-unibe-ch/ese2020/wiki/Reading-list).
